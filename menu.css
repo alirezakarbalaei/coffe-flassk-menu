@@ -42,8 +42,8 @@ h1{
   box-shadow: 0 0 5px #333;
 }
 
-a{
-  padding: 5px;
+.swiper a{
+  padding: 10px;
   min-width:60px;
   background-color: rgba(80, 50, 6, 0.651) !important;
   color: #fff;
@@ -53,12 +53,12 @@ a{
   outline: none;
   transition: .5s;
 }
-a:hover{
+.swiper a:hover{
   background-color: #5CB85C !important;
   box-shadow: 0 0 7px #333;
   width: 150px;
 }
-button:hover{
+.swiper button:hover{
   cursor:pointer;
 }
 
@@ -111,7 +111,7 @@ button:hover{
   .swiper-slide h4{
     font-size:13px;
   }
-  a:hover{
+  .swiper a:hover{
     background-color: #5CB85C !important;
     box-shadow: 0 0 7px #333;
     width: 60px;

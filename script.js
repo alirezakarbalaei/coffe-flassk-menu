@@ -163,7 +163,7 @@ function displayCart() {
       + "<td>" + cartArray[i].name + "</td>" 
       + "<td>" + cartArray[i].price + "$</td>"
       + "<td><div class='input-group'><button class='minus-item input-group-addon btn btn-primary' data-name=" + cartArray[i].name + ">-</button>"
-      + "<input type='number' id='" + cartArray[i].name +"' class='item-count form-control' data-name='" + cartArray[i].name + "' value='" + cartArray[i].count + "'>"
+      + "<input type='number' name='" + cartArray[i].name +"' class='item-count form-control' data-name='" + cartArray[i].name + "' value='" + cartArray[i].count + "'>"
       + "<button class='plus-item btn btn-primary input-group-addon' data-name=" + cartArray[i].name + ">+</button></div></td>"
       + "<td><button class='delete-item btn btn-danger' data-name=" + cartArray[i].name + "><i class='fas fa-trash-alt'></i></button></td>"
       + " = " 
@@ -225,3 +225,16 @@ var swiper = new Swiper(".mySwiper", {
     prevEl: ".swiper-button-prev",
   },
 });
+
+
+
+
+$('.check_reserve').on('click',()=>{
+ console.log('sdfjsdfgf')
+})
+
+
+
+let orderValues = cart;
+
+console.log(orderValues)
